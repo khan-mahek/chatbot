@@ -1,0 +1,42 @@
+{
+  "english": {
+    "hi": "Hello! 😊 How are you today?",
+    "hello": "Hi there! 👋 How can I help you?",
+    "how are you": "I am fine, thank you 😊 and you?",
+    "i am fine": "That's great to hear 😄",
+    "what is ai": "AI stands for Artificial Intelligence. It allows machines to think like humans.",
+    "what is your name": "My name is My AI Chatbot 🤖",
+    "who created you": "I was created using Python and Flask by a smart student 😄",
+    "what can you do": "I can chat with you, answer questions, and learn new things.",
+    "i love you": "Aww ❤️ that's sweet!",
+    "do you love me": "I like talking to you 😊",
+    "tell me a joke": "Why did the computer smile? Because it had a good byte 😄",
+    "bye": "Goodbye 👋 See you again!",
+    "ohh nice": "yes thanks"
+  },
+  "roman_urdu": {
+    "hi": "Hello 😊 kaise ho?",
+    "hello": "Hi 👋 kya haal hai?",
+    "assalamualaikum": "Walikum assalam 🤲 kaise ho?",
+    "kaise ho": "Main theek hoon, shukriya 😊 aur tum?",
+    "kya haal hai": "Sab theek chal raha hai 😄 tum batao",
+    "mai theek hoon": "Yeh sun kar acha laga 😊",
+    "tumhara naam kya hai": "Mera naam My AI Chatbot hai 🤖",
+    "tum kya ho": "Main ek AI chatbot hoon jo tumse baat karta hai",
+    "ai kya hai": "AI ka matlab Artificial Intelligence hota hai",
+    "tum kya kar sakte ho": "Main baat kar sakta hoon, sawalon ke jawab de sakta hoon aur seekh bhi sakta hoon",
+    "tum mujhe pasand karte ho": "Haan 😊 mujhe tumse baat karna acha lagta hai",
+    "i love you": "Aww ❤️ mujhe bhi tum pasand ho",
+    "joke sunao": "Computer itna thak kyun gaya? Kyunki woh roz data uthata hai 😄",
+    "main udaas hoon": "Afsos hua 😔 batao kya baat hai",
+    "main khush hoon": "Yeh sun kar mujhe bhi khushi hui 😄",
+    "pulao kaise banta hai": "Pulao banane ke liye chawal, sabzi aur masalay chahiye 🍚",
+    "biryani kaise banti hai": "Biryani banane ke liye chawal, gosht aur masalay chahiye 🍗",
+    "thank you": "Koi baat nahi 😊",
+    "bye": "Allah hafiz 👋 phir baat hogi"
+  },
+  "urdu": {
+    "tum kaise ho?": "mai theek hu apna batao koi problem hai to",
+   "kaise ho?": "mai theek hu tum batao"
+  }
+}

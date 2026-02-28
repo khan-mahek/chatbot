@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My AI Chatbot</title>
+    <style>
+        body { font-family: Arial; background: #f2f2f2; }
+        .chatbox {
+            width: 400px;
+            margin: 40px auto;
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+        }
+        #chat {
+            height: 300px;
+            overflow-y: auto;
+            border: 1px solid #ccc;
+            padding: 10px;
+            margin-bottom: 10px;
+        }
+        input { width: 75%; padding: 5px; }
+        button { padding: 5px 10px; }
+    </style>
+</head>
+<body>
+
+<div class="chatbox">
+    <h3>🤖 My AI Chatbot</h3>
+    <div id="chat"></div>
+
+    <input id="msg" placeholder="Type message..." />
+    <button onclick="send()">Send</button>
+</div>
+
+<script>
+let learning = false;
+let lastQuestion = "";
+let lastLanguage = "";
+
+function add(text) {
+    document.getElementById("chat").innerHTML += text + "<br>";
+}
+
+function send() {
+    let input = document.getElementById("msg");
+    let message = input.value.trim();
+    if (!message) return;
+
+    add("<b>You:</b> " + message);
+    input.value = "";
+
+    // LEARNING MODE
+    if (learning) {
+        fetch("/learn", {
+            method: "POST",
+            headers: {"Content-Type": "application/json"},
+            body: JSON.stringify({
+                question: lastQuestion,
+                answer: message,
+                language: lastLanguage
+            })
+        })
+        .then(res => res.json())
+        .then(data => {
+            add("<b>Bot:</b> " + data.reply);
+            learning = false;
+        });
+        return;
+    }
+
+    // NORMAL CHAT
+    fetch("/chat", {
+        method: "POST",
+        headers: {"Content-Type": "application/json"},
+        body: JSON.stringify({message: message})
+    })
+    .then(res => res.json())
+    .then(data => {
+        add("<b>Bot:</b> " + data.reply);
+
+        if (data.learn) {
+            learning = true;
+            lastQuestion = data.question;
+            lastLanguage = data.language;
+        }
+    });
+}
+</script>
+
+</body>
+</html>
